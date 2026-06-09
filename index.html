@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио Миши Арефьева: проекты по веб‑разработке и программированию">
+    <meta name="keywords" content="портфолио, веб‑разработка, программирование, JavaScript, HTML, CSS">
+    <meta name="author" content="Миша Арефьев">
+
+    <!-- Open Graph для соцсетей -->
+    <meta property="og:title" content="Моё портфолио — Миша Арефьев">
+    <meta property="og:description" content="Проекты по веб‑разработке и навыки программирования">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="preview.jpg">
+    <meta property="og:url" content="https://ваш-сайт.ru">
+
+    <title>Моё портфолио — Миша Арефьев</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Фавикон -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- Предзагрузка шрифтов (если используете кастомные) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Сквозная навигация с якорями -->
+    <header>
+        <h1>Миша Арефьев</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Секция «Обо мне» с улучшенной семантикой -->
+        <section id="about" class="section">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <img src="WIN_20260609_16_21_19_Pro.jpg" alt="Фото Миши Арефьева" class="profile-photo" loading="lazy">
+                <div class="about-text">
+                    <p>Привет! Я ученик 9 класса, увлекаюсь веб‑разработкой и программированием. Люблю создавать сайты и решать задачи на JavaScript.</p>
+                    <!-- Кнопка для раскрытия полного текста -->
+                    <button class="read-more-btn" onclick="toggleBio()">Подробнее...</button>
+                    <div id="full-bio" class="hidden">
+                        <p>Дополнительно занимаюсь алгоритмами на LeetCode, участвую в школьных IT‑конкурсах. Мечтаю стать full‑stack разработчиком!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция проектов с фильтрацией -->
+        <section id="projects" class="section">
+            <h2>Проекты</h2>
+
+            <!-- Фильтры -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="js">JavaScript</button>
+                <button class="filter-btn" data-filter="html">HTML/CSS</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project" data-category="js">
+                    <h3>Калькулятор</h3>
+                    <p>Простой калькулятор с использованием HTML, CSS и JavaScript.</p>
+                    <a href="calculator.html" class="project-link" target="_blank" rel="noopener noreferrer">Посмотреть проект</a>
+                </div>
+                <div class="project" data-category="js html">
+                    <h3>Список дел</h3>
+                    <p>Todo‑лист с возможностью добавлять и удалять задачи.</p>
+                    <a href="todo.html" class="project-link" target="_blank" rel="noopener noreferrer">Посмотреть проект</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция навыков с прогресс‑барами -->
+        <section id="skills" class="section">
+            <h2>Навыки</h2>
+            <div class="skills-container">
+                <div class="skill">
+                    <span>HTML5</span>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>CSS3</span>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 70%"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <span>Основы Git</span>
+            <div class="progress-bar">
+                <div class="progress" style="width: 60%"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Секция контактов с формой -->
+<section id="contact" class="section">
+    <h2>Контакты</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <p><strong>Email:</strong> misharefev@yandex.ru</p>
+            <p><strong>Телефон:</strong> +7 XXX XXX‑XX‑XX</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/ваш-профиль" target="_blank">ваш‑профиль</a></p>
+        </div>
+
+        <!-- Форма обратной связи -->
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Отправить</button>
+        </form>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Миша Арефьев</p>
+    <!-- Плавная прокрутка к верху -->
+    <button class="scroll-to-top" onclick="scrollToTop()">↑ Наверх</button>
+</footer>
+
+<!-- Скрипты -->
+<script>
+// Функция для раскрытия биографии
+function toggleBio() {
+    const fullBio = document.getElementById('full-bio');
+    const button = document.querySelector('.read-more-btn');
+
+    if (fullBio.classList.contains('hidden')) {
+        fullBio.classList.remove('hidden');
+        button.textContent = 'Скрыть';
+    } else {
+        fullBio.classList.add('hidden');
+        button.textContent = 'Подробнее...';
+    }
+}
+
+// Плавная прокрутка к верху
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+// Обработчик отправки формы
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Сообщение отправлено! (В реальной версии здесь будет отправка на сервер)');
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>
